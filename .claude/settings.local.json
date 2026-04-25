@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/Luciu/projects/comfyui/image-studio/**)",
+      "Bash(npm create *)",
+      "Read(//c/Users/Luciu/.claude/projects/c--Users-Luciu-projects-W-rfelspiele/**)"
+    ]
+  }
+}
